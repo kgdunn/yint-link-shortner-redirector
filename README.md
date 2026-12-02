@@ -33,6 +33,10 @@ point to nothing. `--list-auto` lists those; `--delete-junk` deletes them.
   `POSTGRES_PASSWORD`. Both containers read it.
 - `static/`: the site's own files (PDFs, media), served by Caddy and mounted into the app.
 
+## Backups
+
+Nightly to S3: the database and `static/`. Setup and restore: [docs/backup.md](docs/backup.md).
+
 ## Tests
 
 ```bash
